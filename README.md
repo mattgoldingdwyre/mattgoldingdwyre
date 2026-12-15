@@ -34,6 +34,7 @@ Business school student (SKEMA Business School, Master in Management) with a B2B
 #### 🧰 Tools
 
 **Tech & AI:** LLMs and prompt engineering, AI-assisted development (Claude Code), HTML/CSS/JavaScript (basics), generative AI, Figma
+
 **Business:** Pipedrive, HubSpot (certified), Sales Navigator, Excel / Google Sheets, Microsoft 365
 **Next up:** Microsoft Power Platform and Copilot Studio
 
