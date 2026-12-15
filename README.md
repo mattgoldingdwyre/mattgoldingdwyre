@@ -2,7 +2,7 @@
 
 Business school student (SKEMA Business School, Master in Management) with a B2B sales background, moving towards **solution engineering: business applications, automation and AI**. I like finding the repetitive part of a business process and turning it into something faster and measurable.
 
-📍 Paris · 🔎 Looking for an apprenticeship from **September 2027** · 🇫🇷 🇬🇧 🇪🇸
+📍 Paris · 🔎 Looking for an apprenticeship from **September 2027** · 
 
 ---
 
