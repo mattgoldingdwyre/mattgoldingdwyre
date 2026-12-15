@@ -18,7 +18,7 @@ Business school student (SKEMA Business School, Master in Management) with a B2B
 
 #### 📈 Track record: 5 months in B2B sales
 
-*Business Developer (SDR) at Student Pop, a student-staffing start-up, Jul. to Dec. 2026, selling to C-level decision-makers.*
+*Business Developer (SDR) at Student Pop, a student-staffing start-up, Aug. to Dec. 2026, selling to C-level decision-makers.*
 
 | | |
 |---|---|
